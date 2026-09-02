@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============ BASE STYLES ============ */
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-200 font-mono antialiased;
+    font-family: 'Inter', 'JetBrains Mono', monospace;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+  }
+
+  code, pre, .font-mono, [class*="mono"] {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+}
+
+/* ============ SCROLLBAR ============ */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff41;
+}
+
+/* ============ GLOW TEXT EFFECTS ============ */
+.glow-text-green {
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.5), 0 0 20px rgba(0, 255, 65, 0.3), 0 0 40px rgba(0, 255, 65, 0.1);
+}
+
+.glow-text-cyan {
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5), 0 0 20px rgba(0, 212, 255, 0.3), 0 0 40px rgba(0, 212, 255, 0.1);
+}
+
+.glow-text-red {
+  text-shadow: 0 0 10px rgba(255, 0, 64, 0.5), 0 0 20px rgba(255, 0, 64, 0.3);
+}
+
+/* ============ NEON GLOW UTILITY CLASSES ============ */
+.neon-glow-green {
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.4), inset 0 0 10px rgba(0, 255, 65, 0.2);
+}
+
+.neon-glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4), inset 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 20px rgba(176, 0, 255, 0.4);
+}
+
+.neon-text-green {
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.8);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.8);
+}
+
+/* ============ GLASSMORPHISM PANEL STYLES ============ */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-modal {
+  background: rgba(10, 14, 23, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 255, 65, 0.3);
+  box-shadow: 0 0 40px rgba(0, 255, 65, 0.15), 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.glassmorphism {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ============ GLOW BORDER EFFECTS ============ */
+.glow-border-green {
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.2), inset 0 0 10px rgba(0, 255, 65, 0.05);
+}
+
+.glow-border-cyan {
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2), inset 0 0 10px rgba(0, 212, 255, 0.05);
+}
+
+.glow-border-red {
+  box-shadow: 0 0 10px rgba(255, 0, 64, 0.2), inset 0 0 10px rgba(255, 0, 64, 0.05);
+}
+
+/* ============ NEON GLOW BORDER EFFECTS ============ */
+.neon-glow-green {
+  border-color: #00ff41 !important;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.4), inset 0 0 15px rgba(0, 255, 65, 0.15) !important;
+}
+
+.neon-glow-cyan {
+  border-color: #00d4ff !important;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.4), inset 0 0 15px rgba(0, 212, 255, 0.15) !important;
+}
+
+.neon-glow-purple {
+  border-color: #b000ff !important;
+  box-shadow: 0 0 15px rgba(176, 0, 255, 0.4), inset 0 0 15px rgba(176, 0, 255, 0.15) !important;
+}
+
+.neon-glow-red {
+  border-color: #ff0040 !important;
+  box-shadow: 0 0 15px rgba(255, 0, 64, 0.4), inset 0 0 15px rgba(255, 0, 64, 0.15) !important;
+}
+
+.neon-glow-gold {
+  border-color: #ffb700 !important;
+  box-shadow: 0 0 15px rgba(255, 183, 0, 0.4), inset 0 0 15px rgba(255, 183, 0, 0.15) !important;
+}
+
+/* ============ SVG ANIMATED MONEY STREAMS & CONNECTIONS ============ */
+@keyframes moneyStreamFlow {
+  from {
+    stroke-dashoffset: 40;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-money-stream {
+  stroke-dasharray: 8 4;
+  animation: moneyStreamFlow 1.2s linear infinite;
+}
+
+.animate-money-stream-fast {
+  stroke-dasharray: 10 5;
+  animation: moneyStreamFlow 0.8s linear infinite;
+}
+
+.animate-beam-flow {
+  stroke-dasharray: 6 6;
+  animation: moneyStreamFlow 2s linear infinite;
+}
+
+/* ============ PULSE ANIMATION FOR LIVE INDICATORS ============ */
+.pulse-live {
+  animation: pulse-live 2s ease-in-out infinite;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(0, 255, 65, 0.7);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 0 8px rgba(0, 255, 65, 0);
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+
+/* ============ MATRIX BACKGROUND ============ */
+.matrix-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.matrix-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(0, 255, 65, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(0, 212, 255, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(167, 85, 247, 0.02) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============ SCAN LINE EFFECT ============ */
+.scan-line::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 65, 0.3), transparent);
+  animation: scan-line-move 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scan-line-move {
+  0% { top: -2px; }
+  100% { top: 100%; }
+}
+
+/* ============ CARD STYLES ============ */
+.cyber-card {
+  @apply bg-dark-card border border-dark-border rounded-lg;
+  transition: all 0.3s ease;
+}
+
+.cyber-card:hover {
+  border-color: rgba(0, 255, 65, 0.3);
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.1);
+}
+
+.cyber-glass {
+  @apply backdrop-blur-md bg-slate-900/90 border border-emerald-500/30 shadow-[0_0_20px_rgba(0,255,65,0.15)];
+}
+
+.cyber-glass-card {
+  @apply backdrop-blur-md bg-slate-900/80 border border-slate-800/80 rounded-xl shadow-lg transition-all duration-300;
+}
+
+.cyber-glass-card:hover {
+  border-color: rgba(0, 255, 65, 0.35);
+  box-shadow: 0 0 25px rgba(0, 255, 65, 0.12);
+}
+
+/* ============ BUTTON STYLES ============ */
+.cyber-btn {
+  @apply px-4 py-2 rounded font-medium transition-all duration-300;
+  position: relative;
+  overflow: hidden;
+}
+
+.cyber-btn-green {
+  @apply bg-cyber-green/10 text-cyber-green border border-cyber-green/30;
+}
+
+.cyber-btn-green:hover {
+  @apply bg-cyber-green/20 border-cyber-green/50;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+}
+
+.cyber-btn-cyan {
+  @apply bg-cyber-cyan/10 text-cyber-cyan border border-cyber-cyan/30;
+}
+
+.cyber-btn-cyan:hover {
+  @apply bg-cyber-cyan/20 border-cyber-cyan/50;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+.cyber-btn-red {
+  @apply bg-cyber-red/10 text-cyber-red border border-cyber-red/30;
+}
+
+.cyber-btn-red:hover {
+  @apply bg-cyber-red/20 border-cyber-red/50;
+  box-shadow: 0 0 20px rgba(255, 0, 64, 0.3);
+}
+
+/* ============ INPUT STYLES ============ */
+.cyber-input {
+  @apply bg-dark-bg border border-dark-border rounded px-4 py-2 text-gray-200 w-full transition-all duration-300;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.cyber-input:focus {
+  @apply outline-none border-cyber-green/50;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.15);
+}
+
+/* ============ TABLE STYLES ============ */
+.cyber-table {
+  @apply w-full text-left text-sm;
+}
+
+.cyber-table thead th {
+  @apply text-cyber-green/70 text-xs uppercase tracking-wider px-4 py-3 border-b border-dark-border;
+}
+
+.cyber-table tbody tr {
+  @apply border-b border-dark-border/50 transition-colors;
+}
+
+.cyber-table tbody tr:hover {
+  @apply bg-dark-hover;
+}
+
+.cyber-table tbody td {
+  @apply px-4 py-3 font-mono text-sm;
+}
+
+/* ============ BADGE STYLES ============ */
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-critical {
+  @apply bg-cyber-red/20 text-cyber-red border border-cyber-red/30;
+}
+
+.badge-high {
+  @apply bg-cyber-orange/20 text-cyber-orange border border-cyber-orange/30;
+}
+
+.badge-medium {
+  @apply bg-cyber-yellow/20 text-cyber-yellow border border-cyber-yellow/30;
+}
+
+.badge-low {
+  @apply bg-cyber-green/20 text-cyber-green border border-cyber-green/30;
+}
+
+/* ============ PROGRESS BAR ============ */
+.progress-bar {
+  @apply h-2 rounded-full bg-dark-border overflow-hidden;
+}
+
+.progress-bar-fill {
+  @apply h-full rounded-full transition-all duration-1000 ease-out;
+  background: linear-gradient(90deg, #00ff41, #00d4ff);
+}
+
+/* ============ LOADING SPINNER ============ */
+.cyber-spinner {
+  border: 2px solid #1e293b;
+  border-top-color: #00ff41;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============ TAB STYLES ============ */
+.cyber-tab {
+  @apply px-4 py-2 text-sm font-medium text-gray-400 border-b-2 border-transparent transition-all cursor-pointer;
+}
+
+.cyber-tab:hover {
+  @apply text-gray-200;
+}
+
+.cyber-tab.active {
+  @apply text-cyber-green border-cyber-green;
+}
