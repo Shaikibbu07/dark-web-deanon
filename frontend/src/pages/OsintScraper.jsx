@@ -275,7 +275,7 @@ export default function OsintScraper() {
 
   const handleMergeToKnowledgeGraph = () => {
     setMergedToGraph(true)
-    addTerminalLog(`[GRAPH] Entity cluster (${extractedData.suspectedActor} + ${extractedData.wallets.length} wallets) merged into Neo4j Knowledge Graph.`)
+    addTerminalLog(`[GRAPH SUCCESS] Merged ${extractedData.suspectedActor} entity cluster (${extractedData.wallets.length} Crypto Wallets, ${extractedData.pgpKeys.length} PGP Keys, ${extractedData.handles.length} Handles) into system Knowledge Graph, Threat Actor Registry, and IOC Manager!`)
   }
 
   const handleRunStylometry = () => {
