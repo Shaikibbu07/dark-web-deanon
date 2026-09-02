@@ -163,13 +163,57 @@ mQGNBF+771EBDAD55... 7E1C 3D4F 5A6B 8C9D 0E2F 1A3B 4C5D 6E7F 8A9B 2A8B
         { platform: 'Telegram', handle: '@crypto_gh0st_leak', status: 'Seller Desk' },
         { platform: 'Telegram', handle: '@bf_carding_root', status: 'Group Admin' }
       ],
-      threatLevel: 84,
-      suspectedActor: 'CryptoGh0st',
-      matchedClearnet: 'Alex Kovalev (87.4% Stylometry Match)',
       graphNodes: [
         { id: 'CryptoGh0st', type: 'Dark Web Actor', color: '#ff0040' },
         { id: '0x388C...9297', type: 'ETH Wallet', color: '#f97316' },
         { id: 'Alex Kovalev', type: 'Clearnet POI', color: '#00ff41' },
+      ]
+    }
+  },
+  blackmarket: {
+    title: 'BlackMarket Reloaded v4',
+    url: 'http://blackmkt44xzy89a.onion/listing/zero-day-exploit-44',
+    rawText: `=== BLACKMARKET RELOADED V4 LISTING ===
+Vendor: N1ghtCrawler
+Rating: 4.99/5.00 (580 deals)
+Listing: Unpatched Zero-Day Exploit Payload + C2 Control Panel
+
+Description:
+just launched the new zero-day batch... unpatched remote execution. escrow only via admin, no exceptions!!! don't DM without PGP or you will be ignored, no exceptions. check my feedback on dread... if you're new here, start small and see for yourself. peace out.
+
+Payment & Escrow Wallets:
+BTC: bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4
+XMR: 888t2510967812bc8f420194a8e239102938401928301923
+ETH: 0x3fC91A3af7030005489472346744e6488685e4c3
+
+Communications & Support:
+Telegram: @n1ght_c2_broker
+Jabber: n1ghtcrawler@exploit.im
+
+PGP PUBLIC KEY:
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+mQGNBF+999EBDAD99... 99FF 88EE 77DD 66CC 55BB 44AA 3399 2288 1177 0066
+-----END PGP PUBLIC KEY BLOCK-----`,
+    results: {
+      wallets: [
+        { type: 'BTC', address: 'bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4', riskTag: 'CRITICAL - Zero-Day Vendor', riskLevel: 'Critical', btcValue: '5.20 BTC' },
+        { type: 'XMR', address: '888t2510967812bc8f...923', riskTag: 'HIGH - Stealth Escrow', riskLevel: 'High', btcValue: '45.0 XMR' },
+        { type: 'ETH', address: '0x3fC91A3af7030005489472346744e6488685e4c3', riskTag: 'MEDIUM - Smart Contract Deposit', riskLevel: 'Medium', btcValue: '8.10 ETH' },
+      ],
+      pgpKeys: [
+        { keyId: '99FF 88EE 77DD 66CC 55BB 44AA 3399 2288 1177 0066', bits: 'RSA 4096', user: 'N1ghtCrawler <n1ght@blackmarket.onion>', status: 'Verified' }
+      ],
+      handles: [
+        { platform: 'Telegram', handle: '@n1ght_c2_broker', status: 'Broker Desk' },
+        { platform: 'Jabber', handle: 'n1ghtcrawler@exploit.im', status: 'Encrypted XMPP' }
+      ],
+      threatLevel: 95,
+      suspectedActor: 'N1ghtCrawler',
+      matchedClearnet: 'Marcus Webb (91.8% Stylometry Match)',
+      graphNodes: [
+        { id: 'N1ghtCrawler', type: 'Dark Web Actor', color: '#ff0040' },
+        { id: 'bc1qw50...f3t4', type: 'BTC Wallet', color: '#f97316' },
+        { id: 'Marcus Webb', type: 'Clearnet POI', color: '#00ff41' },
       ]
     }
   }
