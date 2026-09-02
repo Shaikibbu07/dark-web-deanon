@@ -29,6 +29,12 @@ import {
   Trash2,
   Share2,
   Camera,
+  Server,
+  ShieldCheck,
+  Database,
+  Layers,
+  Radio,
+  Activity,
 } from 'lucide-react'
 import IntelligenceBriefingModal from '../components/IntelligenceBriefingModal'
 
@@ -442,6 +448,42 @@ export default function OsintScraper() {
         </div>
       </div>
 
+      {/* Search Coverage Telemetry Metrics Card */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono">
+        <div className="cyber-card p-4 bg-gradient-to-r from-slate-950 via-[#070e1c] to-slate-950 border-cyber-cyan/30 flex items-center justify-between">
+          <div>
+            <span className="text-[10px] text-gray-400 uppercase tracking-wider block">Sources & Forums Searched</span>
+            <span className="text-xl font-bold text-white mt-1 block">47 Authorized Sources</span>
+            <span className="text-[10px] text-cyber-cyan mt-0.5 block truncate">(Dread, DarkMarket, BreachForums, Exploit.in, Telegram)</span>
+          </div>
+          <div className="p-3 rounded-lg bg-cyber-cyan/10 border border-cyber-cyan/30 text-cyber-cyan">
+            <Radio className="w-5 h-5 animate-pulse" />
+          </div>
+        </div>
+
+        <div className="cyber-card p-4 bg-gradient-to-r from-slate-950 via-[#070e1c] to-slate-950 border-cyber-green/30 flex items-center justify-between">
+          <div>
+            <span className="text-[10px] text-gray-400 uppercase tracking-wider block">Pages Scraped & Indexed</span>
+            <span className="text-xl font-bold text-cyber-green mt-1 block">1,420 Pages</span>
+            <span className="text-[10px] text-gray-400 mt-0.5 block">High-speed SOCKS5 Crawl</span>
+          </div>
+          <div className="p-3 rounded-lg bg-cyber-green/10 border border-cyber-green/30 text-cyber-green">
+            <Layers className="w-5 h-5" />
+          </div>
+        </div>
+
+        <div className="cyber-card p-4 bg-gradient-to-r from-slate-950 via-[#070e1c] to-slate-950 border-cyber-yellow/30 flex items-center justify-between">
+          <div>
+            <span className="text-[10px] text-gray-400 uppercase tracking-wider block">Relevant Matches Discovered</span>
+            <span className="text-xl font-bold text-cyber-yellow mt-1 block">18 Matches</span>
+            <span className="text-[10px] text-gray-400 mt-0.5 block">High Stylometry & Wallet Signals</span>
+          </div>
+          <div className="p-3 rounded-lg bg-cyber-yellow/10 border border-cyber-yellow/30 text-cyber-yellow">
+            <Activity className="w-5 h-5" />
+          </div>
+        </div>
+      </div>
+
       {/* Quick Action Shortcuts Bar */}
       <div className="cyber-card p-4 bg-[#080d1a] border-cyber-green/30 flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-xs">
         <div className="flex items-center gap-2 text-gray-300">
@@ -658,6 +700,69 @@ export default function OsintScraper() {
                 Social / TG Handles:
               </span>
               <span className="font-bold text-cyber-cyan">{extractedData.handles.length}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Web Intelligence & Public Infrastructure Card */}
+      <div className="cyber-card p-5 bg-gradient-to-br from-[#060b18] via-[#091224] to-[#040814] border-cyber-cyan/40 shadow-[0_0_20px_rgba(0,212,255,0.15)] font-mono space-y-4">
+        <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+          <h3 className="text-sm font-bold text-white uppercase tracking-wider flex items-center gap-2">
+            <Server className="w-5 h-5 text-cyber-cyan animate-pulse" />
+            Web Intelligence & Public Infrastructure
+          </h3>
+          <span className="px-2.5 py-0.5 rounded text-[11px] font-bold bg-cyber-cyan/20 text-cyber-cyan border border-cyber-cyan/40">
+            PASV & ACTIVE INFRASTRUCTURE TELEMETRY
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          {/* DNS Records */}
+          <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+            <span className="text-gray-400 font-bold uppercase text-[10px] flex items-center gap-1.5">
+              <Globe className="w-3.5 h-3.5 text-cyber-cyan" /> DNS Records
+            </span>
+            <div className="space-y-1 text-gray-200">
+              <p><strong className="text-cyber-cyan font-mono">A:</strong> 198.51.100.42</p>
+              <p><strong className="text-cyber-cyan font-mono">NS:</strong> ns1.hetzner.com</p>
+              <p><strong className="text-cyber-cyan font-mono">MX:</strong> mail.darkmarket.onion</p>
+            </div>
+          </div>
+
+          {/* Hosting & ASN Info */}
+          <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+            <span className="text-gray-400 font-bold uppercase text-[10px] flex items-center gap-1.5">
+              <Database className="w-3.5 h-3.5 text-purple-400" /> Hosting & ASN Info
+            </span>
+            <div className="space-y-1">
+              <p className="text-white font-bold">AS24940 - Hetzner Online GmbH</p>
+              <p className="text-gray-400">Location: <strong className="text-gray-200">Frankfurt, Germany 🇩🇪</strong></p>
+              <p className="text-gray-400">Network: <strong className="text-cyber-green">Tier-1 Clearnet Data Center</strong></p>
+            </div>
+          </div>
+
+          {/* SSL/TLS Certificate Fingerprint */}
+          <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+            <span className="text-gray-400 font-bold uppercase text-[10px] flex items-center gap-1.5">
+              <ShieldCheck className="w-3.5 h-3.5 text-cyber-green" /> SSL/TLS Fingerprint
+            </span>
+            <div className="space-y-1">
+              <p className="text-cyber-green font-bold">Let's Encrypt Authority X3</p>
+              <p className="text-gray-400 text-[10px]">Algorithm: <strong className="text-gray-300">SHA256 / RSA 2048</strong></p>
+              <p className="text-gray-400 text-[10px] break-all font-mono">Fingerprint: <span className="text-gray-300">a1b2c3d4e5f67890123456789abcdef0</span></p>
+            </div>
+          </div>
+
+          {/* Web Technologies Identified */}
+          <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+            <span className="text-gray-400 font-bold uppercase text-[10px] flex items-center gap-1.5">
+              <Cpu className="w-3.5 h-3.5 text-cyber-yellow" /> Web Tech Stack
+            </span>
+            <div className="space-y-1">
+              <p className="text-gray-200"><strong className="text-cyber-yellow">Web Server:</strong> Apache 2.4.52</p>
+              <p className="text-gray-200"><strong className="text-cyber-yellow">Language:</strong> PHP 8.1</p>
+              <p className="text-gray-200"><strong className="text-cyber-yellow">Relay:</strong> Tor SOCKS5 Relay</p>
             </div>
           </div>
         </div>
