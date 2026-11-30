@@ -20,7 +20,7 @@
 
 ---
 
-### 🌐 [**Live Demo Platform**](https://holder-annotation-dress-secretary.trycloudflare.com) • 📊 [**SIH 2026 Slide Deck (PPTX)**](https://holder-annotation-dress-secretary.trycloudflare.com/SIH_2026_SIH26151_Presentation.pptx) • 📄 [**User Manual (PDF)**](https://holder-annotation-dress-secretary.trycloudflare.com/GMV_DF_User_Guide.pdf)
+### 🌐 [**Live Demo Platform**](https://shaikibbu07.github.io/dark-web-deanon/) • 📊 [**SIH 2026 Slide Deck (PPTX)**](https://holder-annotation-dress-secretary.trycloudflare.com/SIH_2026_SIH26151_Presentation.pptx) • 📄 [**User Manual (PDF)**](https://holder-annotation-dress-secretary.trycloudflare.com/GMV_DF_User_Guide.pdf)
 
 </div>
 
